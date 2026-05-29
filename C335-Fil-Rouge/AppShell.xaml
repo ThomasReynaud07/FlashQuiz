@@ -10,5 +10,9 @@
         Title="Home"
         ContentTemplate="{DataTemplate local:MainPage}"
         Route="MainPage" />
+    <ShellContent
+        Title="Profil"
+        ContentTemplate="{DataTemplate local:ProfilePage}"
+        Route="ProfilePage"
 
 </Shell>
